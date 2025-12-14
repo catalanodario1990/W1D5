@@ -1,0 +1,175 @@
+* {
+    margin: 0
+}
+
+body {
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Montserrat", sans-serif;
+}
+
+header {
+    background-color: #222f3e;
+    color: white;
+}
+
+header img {
+    width: 160px;
+    margin-left: -15px;
+
+}
+
+nav {
+    background-color: #354758;
+    
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-left: 20px;
+}
+
+nav li {
+    display: inline;
+    padding: 5px;
+    
+}
+
+.container {
+    
+    display: block;
+    margin: auto;
+    width: 95%;
+}
+
+main {
+    background-color: lightgray;
+    padding: 25px;
+    
+}
+
+.notice {
+    background-color: orange;
+    color: white;
+    padding: 15 px 0;
+    text-align: center;
+    font-weight: bold;   
+}
+
+.herosection {
+    background-image: url(assets/bg-image.png);
+    color: white;
+    text-align: center;
+    margin: 25px 0;
+    padding: 70px 0;
+    background-size: contain;
+}
+
+.section1 {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+
+.sectionTitle h3,.sectionTitle a {
+    display: inline;
+
+}
+
+.Cardcontainer{display: flex;gap: 20px;
+    padding-top: 20px;
+}
+
+.Card1 {
+    background-image: url(assets/img_1.jpg);
+    width: 280px;
+    height: 400px;
+    background-size: cover;
+    border-radius: 15px;
+    display: inline-block;
+    vertical-align: left;
+    flex:1;
+    
+}
+
+.Card2 {
+    background-image: url(assets/img_2.jpg);
+    width: 280px;
+    height: 400px;
+    background-size: cover;
+    border-radius: 15px;
+    display: inline-block;
+    vertical-align: left;
+    flex:1;
+}
+
+.Card3 {
+    background-image: url(assets/img_3.jpg);
+    width: 280px;
+    height: 400px;
+    background-size: cover;
+    border-radius: 15px;
+    display: inline-block;
+    flex:1;
+}
+
+.Card4 {
+    background-image: url(assets/img_4.jpg);
+    width: 280px;
+    height: 400px;
+    background-size: cover;
+    border-radius: 15px;
+    display: inline-block;
+    flex:1;
+}
+
+.section2 { padding: 25px 0;
+          text-align: center;
+
+}
+
+.section3 { padding: 25px 0;
+          text-align: center;
+
+}
+
+.section2 img{ width: 100%;
+ 
+}
+
+.section2 h3, .section2 a{ display: inline;
+                           
+}
+
+.section3 img{ width: 100%;
+}
+
+.section3 h3, .section3 a{ display: inline-block;
+                           
+}
+
+.topfooter {
+    background-color: #354758;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.back-to-top{color: white;}
+
+.bottomfooter {
+    background-color: #222f3e;
+    text-align: center;  
+    padding: 25px; 
+}
+
+.bottomfooter img{width: 150px;
+                  height: auto;
+}
